@@ -19,6 +19,7 @@ export function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [servicesDropdown, setServicesDropdown] = useState(false);
   const location = useLocation();
+  const isLightHeader = location.pathname === '/contact';
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 24);
@@ -35,9 +36,13 @@ export function Header() {
     <header
       className={cn(
         'fixed top-0 w-full z-50 transition-all duration-300',
-        scrolled
-          ? 'bg-[#060D1A]/95 backdrop-blur-md border-b border-[#1A2942] py-3 shadow-2xl shadow-black/40'
-          : 'bg-gradient-to-b from-[#060D1A]/95 via-[#060D1A]/60 to-transparent py-4 border-b border-white/5'
+        isLightHeader
+          ? scrolled
+            ? 'bg-[#FBF9F5]/95 backdrop-blur-md border-b border-[#E5DFD5] py-3 shadow-sm'
+            : 'bg-[#FBF9F5]/95 backdrop-blur-md border-b border-[#E5DFD5] py-4'
+          : scrolled
+            ? 'bg-[#060D1A]/95 backdrop-blur-md border-b border-[#1A2942] py-3 shadow-2xl shadow-black/40'
+            : 'bg-gradient-to-b from-[#060D1A]/95 via-[#060D1A]/60 to-transparent py-4 border-b border-white/5'
       )}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -53,7 +58,12 @@ export function Header() {
               />
             </div>
             <div className="hidden sm:flex flex-col">
-              <span className="font-serif tracking-[0.2em] text-white text-xs uppercase font-bold group-hover:text-[#C5A059] transition-colors whitespace-nowrap">
+              <span
+                className={cn(
+                  'font-serif tracking-[0.2em] text-xs uppercase font-bold group-hover:text-[#C5A059] transition-colors whitespace-nowrap',
+                  isLightHeader ? 'text-[#071222]' : 'text-white'
+                )}
+              >
                 CAPITAL CORRIDOR
               </span>
               <span className="text-[8px] uppercase tracking-[0.22em] text-[#C5A059] font-medium whitespace-nowrap">
@@ -80,7 +90,11 @@ export function Header() {
                       to={link.path}
                       className={cn(
                         'px-2 xl:px-2.5 2xl:px-3 py-2 text-[10.5px] xl:text-[11px] font-medium tracking-[0.08em] xl:tracking-[0.12em] uppercase transition-colors inline-flex items-center gap-0.5 xl:gap-1 whitespace-nowrap shrink-0',
-                        isActive ? 'text-[#C5A059]' : 'text-slate-300 hover:text-white'
+                        isActive
+                          ? 'text-[#C5A059]'
+                          : isLightHeader
+                            ? 'text-[#071222] hover:text-[#C5A059]'
+                            : 'text-slate-300 hover:text-white'
                       )}
                     >
                       <span className="whitespace-nowrap">{link.name}</span>
@@ -181,7 +195,11 @@ export function Header() {
                   to={link.path}
                   className={cn(
                     'px-2 xl:px-2.5 2xl:px-3 py-2 text-[10.5px] xl:text-[11px] font-medium tracking-[0.08em] xl:tracking-[0.12em] uppercase transition-colors relative whitespace-nowrap shrink-0',
-                    isActive ? 'text-[#C5A059]' : 'text-slate-300 hover:text-white'
+                    isActive
+                      ? 'text-[#C5A059]'
+                      : isLightHeader
+                        ? 'text-[#071222] hover:text-[#C5A059]'
+                        : 'text-slate-300 hover:text-white'
                   )}
                 >
                   <span className="whitespace-nowrap">{link.name}</span>
@@ -200,7 +218,10 @@ export function Header() {
           <div className="hidden lg:flex items-center shrink-0">
             <Link
               to="/contact"
-              className="inline-flex items-center justify-center px-3 xl:px-4 py-1.5 xl:py-2 text-[10.5px] xl:text-[11px] font-bold uppercase tracking-[0.12em] xl:tracking-[0.15em] text-[#C5A059] border border-[#C5A059]/70 hover:bg-[#C5A059] hover:text-[#060D1A] transition-all duration-200 rounded-sm shadow-sm whitespace-nowrap shrink-0"
+              className={cn(
+                'inline-flex items-center justify-center px-3 xl:px-4 py-1.5 xl:py-2 text-[10.5px] xl:text-[11px] font-bold uppercase tracking-[0.12em] xl:tracking-[0.15em] border border-[#C5A059]/70 hover:bg-[#C5A059] hover:text-[#060D1A] transition-all duration-200 rounded-sm shadow-sm whitespace-nowrap shrink-0',
+                isLightHeader ? 'text-[#071222]' : 'text-[#C5A059]'
+              )}
             >
               Contact Us
             </Link>
@@ -210,13 +231,21 @@ export function Header() {
           <div className="flex lg:hidden items-center gap-2">
             <Link
               to="/contact"
-              className="px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider text-[#C5A059] border border-[#C5A059]/60 rounded-sm whitespace-nowrap"
+              className={cn(
+                'px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider border border-[#C5A059]/60 rounded-sm whitespace-nowrap',
+                isLightHeader ? 'text-[#071222]' : 'text-[#C5A059]'
+              )}
             >
               Contact Us
             </Link>
             <button
               onClick={() => setIsOpen(!isOpen)}
-              className="p-2 text-slate-300 hover:text-white focus:outline-none"
+              className={cn(
+                'p-2 focus:outline-none transition-colors',
+                isLightHeader
+                  ? 'text-[#071222] hover:text-[#C5A059]'
+                  : 'text-slate-300 hover:text-white'
+              )}
               aria-label="Toggle Menu"
             >
               {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
