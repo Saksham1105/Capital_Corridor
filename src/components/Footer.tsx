@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Mail, MessageCircle, Clock, ShieldCheck, ArrowUpRight } from 'lucide-react';
+import { Mail, MessageCircle, ShieldCheck, ArrowUpRight } from 'lucide-react';
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -122,31 +122,30 @@ export function Footer() {
             </div>
           </div>
 
-          {/* Column 4: Registered Offices */}
+          {/* Column 4: Who We Work With */}
           <div className="lg:col-span-2 space-y-4">
             <h3 className="text-white text-[11px] font-bold uppercase tracking-[0.25em] flex items-center gap-2">
-              <span className="w-2.5 h-0.5 bg-[#C5A059]" /> Locations
+              <span className="w-2.5 h-0.5 bg-[#C5A059]" /> Who We Work With
             </h3>
             
-            <div className="space-y-3 text-xs font-light text-slate-400">
-              <div>
-                <div className="text-white font-medium text-[11px]">Office 1</div>
-                <p className="leading-relaxed mt-0.5">Plot No. 401/10, Near Church, Brahampuri, Suchna Kendra Circle, Ajmer, Rajasthan – 305001, India.</p>
-              </div>
-
-              <div>
-                <div className="text-white font-medium text-[11px]">Office 2</div>
-                <p className="leading-relaxed mt-0.5">A-1-A, ACR Scheme, Near Petrol Pump, Vaishali Nagar, Ajmer, Rajasthan – 305001, India.</p>
-              </div>
-
-              <div className="pt-2 border-t border-[#162744]">
-                <div className="flex items-center gap-1.5 text-slate-400 text-[11px]">
-                  <Clock className="h-3 w-3 text-[#C5A059]" />
-                  <span>Mon–Fri: 9 AM – 6 PM</span>
-                </div>
-                <div className="text-[11px] text-slate-500 pl-4.5">Sat: 10 AM – 4 PM</div>
-              </div>
-            </div>
+            <ul className="space-y-2.5 text-xs font-light text-slate-400">
+              <li className="flex items-center gap-2">
+                <ArrowUpRight className="h-3 w-3 text-[#C5A059] shrink-0" />
+                <span>Corporates &amp; Enterprises</span>
+              </li>
+              <li className="flex items-center gap-2">
+                <ArrowUpRight className="h-3 w-3 text-[#C5A059] shrink-0" />
+                <span>Real Estate Developers</span>
+              </li>
+              <li className="flex items-center gap-2">
+                <ArrowUpRight className="h-3 w-3 text-[#C5A059] shrink-0" />
+                <span>Family Offices</span>
+              </li>
+              <li className="flex items-center gap-2">
+                <ArrowUpRight className="h-3 w-3 text-[#C5A059] shrink-0" />
+                <span>Entrepreneurs</span>
+              </li>
+            </ul>
           </div>
 
         </div>
@@ -164,7 +163,7 @@ export function Footer() {
         {/* Bottom Bar */}
         <div className="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-500 font-light">
           <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-4 text-center sm:text-left">
-            <span>&copy; {year} Capital Corridor. All rights reserved. Registered in Ajmer, Rajasthan.</span>
+            <span>&copy; {year} Capital Corridor. All rights reserved.</span>
             <span className="hidden sm:inline text-slate-700">•</span>
             <span>
               Developed By{' '}

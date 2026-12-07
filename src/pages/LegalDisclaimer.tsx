@@ -299,7 +299,7 @@ export function LegalDisclaimer() {
                 </h3>
               </div>
               <p className="font-light text-sm sm:text-base leading-relaxed text-slate-600">
-                Any dispute, controversy, or claim arising out of or in connection with the use of this website, corporate profile, communications, or advisory services shall be subject to the exclusive jurisdiction of the competent courts at <strong>Ajmer, Rajasthan, India</strong>, and governed by the laws of India.
+                Any dispute, controversy, or claim arising out of or in connection with the use of this website, corporate profile, communications, or advisory services shall be subject to the exclusive jurisdiction of the competent courts in <strong>India</strong>, and governed by the laws of India.
               </p>
               <p className="font-light text-sm sm:text-base leading-relaxed text-slate-600">
                 For our complete <strong>Terms of Use</strong>, <strong>Privacy Policy</strong>, <strong>Anti-Money Laundering (AML) Policy</strong>, and other institutional governance policies, please refer to the Capital Corridor website or contact our compliance desk at <a href="mailto:contact@capitalcorridor.in" className="text-[#C5A059] font-medium hover:underline">contact@capitalcorridor.in</a>.
