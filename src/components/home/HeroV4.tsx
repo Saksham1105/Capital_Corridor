@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { motion } from 'motion/react';
-import { ArrowRight, ShieldCheck, Landmark, TrendingUp, Award, Building2 } from 'lucide-react';
+import { ArrowRight, ShieldCheck, Globe } from 'lucide-react';
 
 export function HeroV4() {
   const metrics = [
@@ -115,14 +115,19 @@ export function HeroV4() {
                 </div>
               </div>
 
-              <div className="mt-6 pt-5 border-t border-[#1A2D4E] flex items-center justify-between">
-                <div>
-                  <div className="text-[10px] uppercase tracking-wider text-slate-400">Headquarters</div>
-                  <div className="text-xs text-white font-medium">Ajmer, Rajasthan</div>
+              <div className="mt-6 pt-5 border-t border-[#1A2D4E] flex items-end justify-between gap-4">
+                <div className="space-y-1">
+                  <div className="text-[10px] uppercase tracking-[0.2em] text-[#C5A059] font-semibold flex items-center gap-1.5">
+                    <Globe className="h-3.5 w-3.5 shrink-0" /> Advisory Reach
+                  </div>
+                  <div className="text-sm font-serif font-semibold text-white">Across India</div>
+                  <p className="text-[11px] text-slate-400 font-light leading-snug">
+                    Supporting businesses and institutions across diverse financial markets.
+                  </p>
                 </div>
                 <Link 
                   to="/about" 
-                  className="text-[10px] uppercase font-bold text-[#C5A059] tracking-widest hover:underline flex items-center gap-1"
+                  className="text-[10px] uppercase font-bold text-[#C5A059] tracking-widest hover:underline flex items-center gap-1 shrink-0"
                 >
                   <span>Firm Profile</span>
                   <span>&rarr;</span>

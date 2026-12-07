@@ -14,8 +14,8 @@ export function Home() {
   return (
     <>
       <SEO
-        title="Capital Corridor — Financial Advisory & Structured Finance | Ajmer, Rajasthan"
-        description="Three decades of debt syndication, structured finance, investment banking advisory, and capital markets solutions firm based in Ajmer, Rajasthan. Serving corporates and investors across India."
+        title="Capital Corridor — Financial Advisory & Structured Finance"
+        description="Three decades of debt syndication, structured finance, investment banking advisory, and capital markets solutions. Serving corporates and investors across India."
       />
 
       <main className="bg-[#050C18] min-h-screen text-slate-100 selection:bg-[#C5A059] selection:text-[#050C18]">

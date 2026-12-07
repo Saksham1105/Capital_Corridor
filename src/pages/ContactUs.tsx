@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { SEO } from '../components/SEO';
-import { Phone, Mail, MapPin, Clock, MessageCircle, CheckCircle2, Shield, ExternalLink, ArrowRight } from 'lucide-react';
+import { Phone, Mail, Compass, MessageCircle, CheckCircle2, Shield, ExternalLink, ArrowRight } from 'lucide-react';
 
 export function ContactUs() {
   const [submitted, setSubmitted] = useState(false);
@@ -34,7 +34,7 @@ export function ContactUs() {
   return (
     <div className="flex flex-col w-full bg-[#FBF9F5]">
       <SEO 
-        title="Direct Leadership Consultation — Capital Corridor | Ajmer, Rajasthan" 
+        title="Direct Leadership Consultation — Capital Corridor" 
         description="Schedule a confidential advisory consultation with Partners Rahul Mantri and Daksh Khandelwal for corporate financing, debt syndication, or capital markets advisory."
         canonicalUrl="/contact"
       />
@@ -68,7 +68,7 @@ export function ContactUs() {
       <section className="py-20 px-4 sm:px-6 lg:px-8 border-b border-[#E5DFD5]">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
           
-          {/* Left Column: Direct Leadership & Locations */}
+          {/* Left Column: Direct Leadership & Engagement Process */}
           <div className="lg:col-span-5 space-y-8">
             <div>
               <h2 className="text-2xl sm:text-3xl font-serif font-bold text-slate-900">
@@ -111,26 +111,53 @@ export function ContactUs() {
               </div>
             </div>
 
-            {/* Registered Offices */}
-            <div className="p-6 bg-[#070F1E] text-white rounded-sm space-y-4 border border-[#162744]">
-              <div className="text-xs font-bold uppercase tracking-widest text-[#C5A059] flex items-center gap-2">
-                <MapPin className="h-4 w-4" /> Office Locations (Ajmer)
-              </div>
-              
-              <div className="space-y-3 text-xs text-slate-300 font-light">
-                <div className="border-b border-[#142540] pb-2">
-                  <strong className="text-white block font-medium">Office 1:</strong>
-                  Plot No. 401/10, Near Church, Brahampuri, Suchna Kendra Circle, Ajmer, Rajasthan – 305001, India.
+            {/* Our Engagement Process */}
+            <div className="p-6 bg-[#070F1E] text-white rounded-sm space-y-5 border border-[#162744]">
+              <div className="space-y-2">
+                <div className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#C5A059] flex items-center gap-2">
+                  <Compass className="h-3.5 w-3.5 shrink-0" /> Our Engagement Process
                 </div>
-                <div>
-                  <strong className="text-white block font-medium">Office 2:</strong>
-                  A-1-A, ACR Scheme, Near Petrol Pump, Vaishali Nagar, Ajmer, Rajasthan – 305001, India.
-                </div>
+                <h3 className="text-xl sm:text-2xl font-serif font-bold text-white leading-snug">
+                  A Clear Path Forward.
+                </h3>
               </div>
 
-              <div className="pt-2 border-t border-[#142540] flex items-center gap-2 text-xs text-slate-400">
-                <Clock className="h-3.5 w-3.5 text-[#C5A059]" />
-                <span>Mon–Fri: 9:00 AM – 6:00 PM | Sat: 10:00 AM – 4:00 PM</span>
+              <div className="space-y-4">
+                <div className="flex items-start gap-3.5 border-b border-[#142540] pb-4">
+                  <span className="font-serif text-base font-bold text-[#C5A059] leading-none pt-0.5 shrink-0">
+                    01
+                  </span>
+                  <div className="space-y-1">
+                    <div className="text-sm font-semibold text-white">Share Your Requirements</div>
+                    <p className="text-xs text-slate-300 font-light leading-relaxed">
+                      Tell us about your business, funding requirements and financial objectives.
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3.5 border-b border-[#142540] pb-4">
+                  <span className="font-serif text-base font-bold text-[#C5A059] leading-none pt-0.5 shrink-0">
+                    02
+                  </span>
+                  <div className="space-y-1">
+                    <div className="text-sm font-semibold text-white">Initial Assessment</div>
+                    <p className="text-xs text-slate-300 font-light leading-relaxed">
+                      We review your mandate and understand the nature of your financial requirements.
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3.5">
+                  <span className="font-serif text-base font-bold text-[#C5A059] leading-none pt-0.5 shrink-0">
+                    03
+                  </span>
+                  <div className="space-y-1">
+                    <div className="text-sm font-semibold text-white">Explore the Way Forward</div>
+                    <p className="text-xs text-slate-300 font-light leading-relaxed">
+                      Discuss potential advisory approaches and suitable next steps.
+                    </p>
+                  </div>
+                </div>
               </div>
             </div>
 

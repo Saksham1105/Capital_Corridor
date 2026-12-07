@@ -30,7 +30,7 @@ export function AboutUs() {
     <div className="flex flex-col w-full bg-[#FBF9F5]">
       <SEO 
         title="About Us — Corporate Finance, Structured Credit & Leadership | Capital Corridor" 
-        description="Capital Corridor is a 30-year financial advisory, structured finance, and capital markets solutions firm based in Ajmer, Rajasthan, serving enterprises across India."
+        description="Capital Corridor is a 30-year financial advisory, structured finance, and capital markets solutions firm serving enterprises across India."
         canonicalUrl="/about"
       />
 
